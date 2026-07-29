@@ -1,14 +1,21 @@
 <div align="center">
 
 # Arun Kumar
-### Software Engineer · AI/ML Engineering · M.Sc. Data Science & ML
 
-*Building scalable ML-driven products and data-intensive platforms*
+### Machine Learning Researcher · Software Engineer · AI Systems Builder
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-kumar-361238149/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:arunkumar03.de@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Arun03k)
-![Location](https://img.shields.io/badge/📍_Würzburg,_Germany-4CAF50?style=flat-square&logoColor=white)
+<p>
+  M.Sc. Computer Science @ Julius-Maximilians-Universität Würzburg<br/>
+  Building efficient ML systems and production-oriented software
+</p>
+
+[![CVPRW 2026](https://img.shields.io/badge/CVPRW_2026-Published-8A2BE2?style=for-the-badge)](https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kumar_MobileAgeNet_Lightweight_Facial_Age_Estimation_for_Mobile_Deployment_CVPRW_2026_paper.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arun_Kumar-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/arun-kumar-361238149/)
+[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:arunkumar03.de@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-Arun03k-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/Arun03k)
+
+![Location](https://img.shields.io/badge/Location-Würzburg%2C_Germany-2EA44F?style=flat-square\&logo=googlemaps\&logoColor=white)
+![Open to Work](https://img.shields.io/badge/Open_to-ML_%7C_AI_%7C_Backend_Roles-FFB000?style=flat-square)
 
 </div>
 
@@ -16,102 +23,190 @@
 
 ## About Me
 
-Software engineer with **3+ years of production experience** delivering backend systems, REST APIs, and cloud deployments. Currently pursuing an **M.Sc. in Informatik (Data Science & ML)** at the University of Würzburg, Germany, deepening my expertise in applied machine learning.
+I am a **software engineer and machine learning researcher** focused on turning research ideas into reliable, deployment-ready systems.
 
-I specialise in bridging the gap between ML research and scalable production systems from Django REST services and React frontends to PyTorch models with interpretability tooling.
+I am currently pursuing an **M.Sc. in Computer Science** at the **University of Würzburg**, with a focus on **Data Science, Machine Learning, and Software Engineering**. My experience spans PyTorch research pipelines, efficient model deployment, REST APIs, frontend applications, Docker-based environments, and CI/CD workflows.
 
-- 🏢 **Currently:** Software Engineer @ NanoStruct GmbH, Würzburg
-- 🎓 **Studying:** M.Sc. Informatik (Data Science & ML), University of Würzburg
-- 📄 **Research:** Paper under submission
-- 🌱 **Interests:** ML-driven products, data-intensive platforms, scalable system design
+My recent work, **MobileAgeNet**, was published at the **IEEE/CVF CVPR Workshops 2026** and explores lightweight facial age estimation for real-time mobile deployment.
+
+* 🔬 Researching **efficient ML systems, foundation models, causal inference, and root-cause analysis**
+* 🧠 Working with **PyTorch, model evaluation, hyperparameter optimization, ONNX, and TensorFlow Lite**
+* 🛠️ Building full-stack products with **Python, React, TypeScript, REST APIs, and PostgreSQL**
+* 🚀 Interested in **ML engineering, AI systems, backend engineering, and research-driven product development**
+* 🌍 Based in **Würzburg, Germany**
 
 ---
 
-## Tech Stack
+## Featured Publication
 
-**Languages**
+### [MobileAgeNet: Lightweight Facial Age Estimation for Mobile Deployment](https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kumar_MobileAgeNet_Lightweight_Facial_Age_Estimation_for_Mobile_Deployment_CVPRW_2026_paper.html)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
+**IEEE/CVF Conference on Computer Vision and Pattern Recognition Workshops — MAI Workshop, 2026**
 
-**Backend & APIs**
+[![Paper](https://img.shields.io/badge/CVF-Open_Access-6A5ACD?style=flat-square)](https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kumar_MobileAgeNet_Lightweight_Facial_Age_Estimation_for_Mobile_Deployment_CVPRW_2026_paper.html)
+[![arXiv](https://img.shields.io/badge/arXiv-2604.17007-B31B1B?style=flat-square\&logo=arxiv\&logoColor=white)](https://arxiv.org/abs/2604.17007)
+[![Venue](https://img.shields.io/badge/Venue-CVPRW_2026-8A2BE2?style=flat-square)](https://openaccess.thecvf.com/CVPR2026_workshops/MAI)
 
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+A lightweight facial age-estimation framework built for mobile and edge deployment using a pretrained **MobileNetV3-Large** backbone and compact regression head.
 
-**Machine Learning**
+| Result                    |                                Value |
+| ------------------------- | -----------------------------------: |
+| UTKFace held-out test MAE |                       **4.65 years** |
+| Model size                |                 **3.23M parameters** |
+| On-device latency         |                  **14.4 ms average** |
+| Deployment pipeline       | **PyTorch → ONNX → TensorFlow Lite** |
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
+**Key contributions**
 
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-**DevOps & Cloud**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+* Designed a compact age-regression model for resource-constrained devices
+* Built a reproducible training and evaluation pipeline with structured hyperparameter optimization
+* Applied bounded regression and two-stage fine-tuning for stable training
+* Validated model consistency across PyTorch, ONNX, and TensorFlow Lite deployment formats
 
 ---
 
 ## Featured Projects
 
-### 🌿 Deep Learning — Plant Phenotyping (Research)
-Multitask PyTorch model for simultaneous plant age estimation and leaf count detection.
-- **Grad-CAM** visual interpretability for model explainability
-- **Uncertainty-aware learning** for robust predictions under distribution shift
-- Built as part of M.Sc. research (paper under submission)
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`PyTorch` `Grad-CAM` `Multitask Learning` `Uncertainty Estimation`
+### [Gesture-Controlled Slideshow System](https://github.com/Arun03k/Gesture-Classification-System)
+
+Real-time body-gesture recognition for controlling Reveal.js presentations and an interactive Snake game.
+
+**Highlights**
+
+* MediaPipe Pose keypoint extraction
+* NumPy-only neural network and backpropagation
+* PCA, SGD, Momentum, and Adam implemented from scratch
+* WebSocket integration for live slideshow control
+* Prediction scoring and visualization pipeline
+
+`Python` `NumPy` `MediaPipe` `OpenCV` `FastAPI` `WebSockets`
+
+</td>
+<td width="50%" valign="top">
+
+### [CoreConnect](https://github.com/Arun03k/core-connects)
+
+A full-stack workforce-management platform with a React/TypeScript frontend, Flask API, containerized environments, and automated delivery workflows.
+
+**Highlights**
+
+* React, TypeScript, Redux Toolkit, and Material UI
+* Flask REST backend and authentication-ready architecture
+* Docker development and production environments
+* GitHub Actions for testing, quality checks, and CI/CD
+* [Live application](https://core-connect-seven.vercel.app)
+
+`React` `TypeScript` `Flask` `Docker` `GitHub Actions` `PostgreSQL`
+
+</td>
+</tr>
+</table>
 
 ---
 
-### 🔗 CoreConnect — Workforce Platform
-Full-stack platform designed with an auth-first, scalable architecture.
-- React SPA + Flask REST backend
-- Containerised with Docker, deployed via CI/CD
-- JWT authentication with role-based access control
+## Technical Skills
 
-`React` `Flask` `Docker` `GitHub Actions` `PostgreSQL`
+### AI, Machine Learning & Research
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square\&logo=pytorch\&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square\&logo=scikitlearn\&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square\&logo=opencv\&logoColor=white)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square\&logo=onnx\&logoColor=white)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=flat-square\&logo=tensorflow\&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square\&logo=huggingface\&logoColor=black)
+
+`Machine Learning` `Foundation Models` `Causal Inference` `Root-Cause Analysis` `RAG` `LangGraph` `Model Evaluation` `Research Prototyping`
+
+### Backend, Data & APIs
+
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square\&logo=django\&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square\&logo=fastapi\&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square\&logo=flask\&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square\&logo=postman\&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-512BD4?style=flat-square\&logo=dotnet\&logoColor=white)
+
+### Frontend, Testing & Delivery
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square\&logo=redux\&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square\&logo=react\&logoColor=black)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square\&logo=playwright\&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square\&logo=cypress\&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square\&logo=microsoftazure\&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
 
 ---
 
-## Work Experience
+## Experience Snapshot
 
-| Period | Role | Company |
-|--------|------|---------|
-| Dec 2024 – Present | Software Engineer | NanoStruct GmbH, Würzburg |
-| May – Jul 2024 | Software Engineer Intern | INCLUSYS, Würzburg |
-| Oct 2021 – Sep 2022 | Associate Engineer | L&T Technology Services, India |
-| May – Sep 2021 | Associate Engineer Intern | L&T Technology Services, India |
+### Software Engineer — NanoStruct GmbH
 
-**Highlights:**
-- Delivered 10+ features reducing manual workflows by **20%** at NanoStruct
-- Improved deployment speed by **15%** through automated CI/CD pipelines
-- Built React/React Native apps used by **10,000+ monthly users** at L&T
+**Würzburg, Germany · Dec 2024 – May 2026**
+
+* Owned frontend development for a production-grade hardware-control platform
+* Delivered end-to-end features across architecture, implementation, API integration, and release workflows
+* Integrated frontend modules with backend services and REST APIs
+* Built Docker-based deployment workflows and CI/CD pipelines
+
+### Software Engineer Intern — INCLUSYS
+
+**Würzburg, Germany · May 2024 – Jul 2024**
+
+* Developed React Native features and reusable UI components from Figma designs
+* Fixed application issues and collaborated with UI/UX stakeholders on implementation feasibility
+
+### Associate Software Engineer — L&T Technology Services
+
+**India · Oct 2021 – Sep 2022**
+
+* Developed React and React Native applications serving **10,000+ monthly users**
+* Implemented product features and resolved **30+ production issues**
+* Contributed to enterprise-grade software delivery and maintenance
+
+### Associate Engineer Intern — L&T Technology Services
+
+**India · Jun 2021 – Sep 2021**
+
+* Built REST APIs and C#/.NET backend services with SQL databases
+* Deployed applications on Azure and supported backend data-integration workflows
 
 ---
 
-## GitHub Stats
+## Education
+
+**M.Sc. Computer Science**
+Julius-Maximilians-Universität Würzburg, Germany
+*Focus: Data Science, Machine Learning, and Software Engineering · 2023 – Present*
+
+**B.Tech. Computer Science & Engineering**
+IK Gujral Punjab Technical University, India
+*2017 – 2021*
+
+---
+
+## GitHub Analytics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=Arun03k&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Arun03k&layout=compact&theme=tokyonight&hide_border=true)
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arun03k&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Arun's GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arun03k&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Arun's most used languages"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Arun03k&theme=tokyonight&hide_border=true" alt="Arun's GitHub contribution streak"/>
 
 </div>
 
@@ -119,13 +214,19 @@ Full-stack platform designed with an auth-first, scalable architecture.
 
 ## Languages
 
-🇬🇧 English — Advanced &nbsp;|&nbsp; 🇮🇳 Hindi — Native &nbsp;|&nbsp; 🇩🇪 German — Elementary
+* **English:** Business fluent
+* **Hindi:** Native / bilingual
+* **German:** A2 / basic
 
 ---
 
 <div align="center">
 
-*Open to backend engineering, ML engineering, and research-adjacent engineering roles.*
-*Based in Germany — available for full-time, working student, or thesis collaboration opportunities.*
+### Let’s build useful AI systems.
+
+I am open to opportunities in **Machine Learning Engineering, AI Systems, Backend Engineering, and research-driven software development**.
+
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/arun-kumar-361238149/)
+[![Send an Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:arunkumar03.de@gmail.com)
 
 </div>
