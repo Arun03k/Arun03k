@@ -2,18 +2,11 @@
 
 # Arun Kumar
 
-### Machine Learning Researcher · Software Engineer · AI Systems Builder
+### Software Engineer · Computer Vision Researcher
 
-<p>
-  M.Sc. Computer Science @ Julius-Maximilians-Universität Würzburg<br/>
-  Building efficient ML systems and production-oriented software
-</p>
+**[Portfolio](https://arun03k.github.io/)** &nbsp; · &nbsp; **[LinkedIn](https://www.linkedin.com/in/arun-kumar-361238149/)** &nbsp; · &nbsp; **[Email](mailto:arunkumar03.de@gmail.com)**
 
 [![CVPRW 2026](https://img.shields.io/badge/CVPRW_2026-Published-8A2BE2?style=for-the-badge)](https://openaccess.thecvf.com/content/CVPR2026W/MAI/html/Kumar_MobileAgeNet_Lightweight_Facial_Age_Estimation_for_Mobile_Deployment_CVPRW_2026_paper.html)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arun_Kumar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-kumar-361238149/)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunkumar03.de@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-Arun03k-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Arun03k)
-
 ![Location](https://img.shields.io/badge/Location-Würzburg%2C_Germany-2EA44F?style=flat-square&logo=googlemaps&logoColor=white)
 ![Open to Work](https://img.shields.io/badge/Open_to-ML_%7C_AI_%7C_Backend_Roles-FFB000?style=flat-square)
 
@@ -21,19 +14,14 @@
 
 ---
 
-## About Me
+## About me
 
-I am a **software engineer and machine learning researcher** focused on turning research ideas into reliable, deployment-ready systems.
+I build web and mobile applications and study how computer vision models perform on phones. At **NanoStruct**, I led frontend development for a Raman spectroscopy instrument. At **L&T Technology Services**, I worked on apps used by **10,000+ people each month**.
 
-I am currently pursuing an **M.Sc. in Computer Science** at the **University of Würzburg**, with a focus on **Data Science, Machine Learning, and Software Engineering**. My experience spans PyTorch research pipelines, efficient model deployment, REST APIs, frontend applications, Docker-based environments, and CI/CD workflows.
+I’m pursuing an **M.Sc. in Computer Science at the University of Würzburg**. My thesis examines how consistently models estimate age differences across photographs of the same person over time.
 
-My recent work, **MobileAgeNet**, was published at the **IEEE/CVF CVPR Workshops 2026** and explores lightweight facial age estimation for real-time mobile deployment.
-
-- 🔬 Researching **efficient ML systems, foundation models, causal inference, and root-cause analysis**
-- 🧠 Working with **PyTorch, model evaluation, hyperparameter optimization, ONNX, and TensorFlow Lite**
-- 🛠️ Building full-stack products with **Python, React, TypeScript, REST APIs, and PostgreSQL**
-- 🚀 Interested in **ML engineering, AI systems, backend engineering, and research-driven product development**
-- 🌍 Based in **Würzburg, Germany**
+- [Explore my projects](https://arun03k.github.io/#projects) for demos, code and research.
+- [See my experience](https://arun03k.github.io/#experience) for engineering roles in Germany and India.
 
 ---
 
@@ -65,46 +53,19 @@ A lightweight facial age-estimation framework built for mobile and edge deployme
 
 ---
 
-## Featured Projects
+## Featured projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### [Gesture-controlled slides](https://github.com/Arun03k/Gesture-Classification-System) · [Demo video](https://github.com/Arun03k/Gesture-Classification-System/blob/main/presentation/ml_project_team_31_teaser_video.mp4)
 
-### [Gesture-Controlled Slideshow System](https://github.com/Arun03k/Gesture-Classification-System)
+Control a Reveal.js presentation with arm movements. MediaPipe Pose tracks the presenter, a neural network implemented in NumPy classifies each movement, and WebSockets relay the commands. The project includes backpropagation, PCA and an evaluation pipeline for recorded gestures.
 
-Real-time body-gesture recognition for controlling Reveal.js presentations and an interactive Snake game.
+### [Stocklytics](https://github.com/Arun03k/stocklytics) · [Live demo](https://stocklytics-nine.vercel.app/)
 
-**Highlights**
+Search U.S., European and Indian stocks in a Next.js dashboard. The demo uses TradingView charts. The full application uses NestJS and PostgreSQL to store historical prices without duplicating records when date ranges overlap.
 
-- MediaPipe Pose keypoint extraction
-- NumPy-only neural network and backpropagation
-- PCA, SGD, Momentum, and Adam implemented from scratch
-- WebSocket integration for live slideshow control
-- Prediction scoring and visualization pipeline
+### [CoreConnect](https://github.com/Arun03k/core-connects) · [Session tests](https://github.com/Arun03k/core-connects/blob/main/frontend/src/store/auth.test.ts)
 
-`Python` `NumPy` `MediaPipe` `OpenCV` `FastAPI` `WebSockets`
-
-</td>
-<td width="50%" valign="top">
-
-### [CoreConnect](https://github.com/Arun03k/core-connects)
-
-A full-stack workforce-management platform with a React/TypeScript frontend, Flask API, containerized environments, and automated delivery workflows.
-
-**Highlights**
-
-- React, TypeScript, Redux Toolkit, and Material UI
-- Flask REST backend and authentication-ready architecture
-- Docker development and production environments
-- GitHub Actions for testing, quality checks, and CI/CD
-- [Live application](https://core-connect-seven.vercel.app)
-
-`React` `TypeScript` `Flask` `Docker` `GitHub Actions` `PostgreSQL`
-
-</td>
-</tr>
-</table>
+A workforce app in development. Its React and TypeScript client verifies saved sessions before displaying protected pages. The Flask API uses MongoDB to manage accounts, role-based access and session revocation.
 
 ---
 
@@ -152,16 +113,16 @@ A full-stack workforce-management platform with a React/TypeScript frontend, Fla
 
 ## Experience Snapshot
 
-### Software Engineer — NanoStruct GmbH
+### Software Engineer (Working Student) — NanoStruct GmbH
 **Würzburg, Germany · Dec 2024 – May 2026**
 
-- Owned frontend development for a production-grade hardware-control platform
+- Led frontend development for Alice, a React prototype for controlling Raman spectroscopy equipment
 - Delivered end-to-end features across architecture, implementation, API integration, and release workflows
 - Integrated frontend modules with backend services and REST APIs
 - Built Docker-based deployment workflows and CI/CD pipelines
 
 ### Software Engineer Intern — INCLUSYS
-**Würzburg, Germany · May 2024 – Jul 2024**
+**Würzburg, Germany · May 2024 – Aug 2024**
 
 - Developed React Native features and reusable UI components from Figma designs
 - Fixed application issues and collaborated with UI/UX stakeholders on implementation feasibility
@@ -223,11 +184,10 @@ IK Gujral Punjab Technical University, India
 
 <div align="center">
 
-### Let’s build useful AI systems.
+### [Visit my portfolio](https://arun03k.github.io/) · [Connect on LinkedIn](https://www.linkedin.com/in/arun-kumar-361238149/)
 
 I am open to opportunities in **Machine Learning Engineering, AI Systems, Backend Engineering, and research-driven software development**.
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arun-kumar-361238149/)
 [![Send an Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunkumar03.de@gmail.com)
 
 </div>
